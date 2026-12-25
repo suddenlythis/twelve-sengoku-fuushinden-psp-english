@@ -2,7 +2,7 @@
 
 An unofficial fan translation patch for **Twelve - Warring States: Legend of the Sealed Gods** (Twelve - Sengoku Houshinden / Twelve ～戦国封神伝～).
 It contains only the changes to the game's files, not the game. You need your own copy of
-**Twelve - Sengoku Houshinden (Japan)** (ULJM-05031), the Redump version.
+**Twelve - Sengoku Houshinden (Japan)** (ULJM-05031), the Redump version calls it Twelve - Sengoku **Fuushinden** (Japan) but this reading isn't correct.
 
 Twelve is a tactical role-playing game from Konami, released in Japan in 2005 for the PlayStation Portable. It is set in Yamato, a fantasy mirror of Japan's Warring States period with airships in the sky and spirits in every forest and sword. Twelve heroes, each guarded by one of the great spirits of the zodiac, fight to keep a demon god sealed. The scenario is by Minoru Kawakami and the characters are drawn by Chisato Naruse. This release has the full game in English.
 
