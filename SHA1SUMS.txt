@@ -1,0 +1,13 @@
+Twelve - Warring States: Legend of the Sealed Gods (PSP) - English translation v1.0 - SHA-1 checksums
+
+The release download
+dd27087353dbfb166b780869df1524f1534dfe80  TwelveSengokuHoushinden-EN-v1.0.zip
+
+Files inside the zip
+371607653cebf87e9a057bfdc0fe83e8fb860df6  TwelveSengokuHoushinden-EN-v1.0.xdelta
+
+Your original files
+0ce3a92dba5e49c35f46914d75ee2d46a1af1cd2  Twelve - Sengoku Fuushinden (Japan).iso
+
+After patching
+6eeecae2faf88d1d07ea8744fcac928033041412  Twelve - Sengoku Houshinden (English).iso
