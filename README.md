@@ -105,7 +105,6 @@ text. Nothing about the story, the events or the rules was changed.
 
 ## Not translated
 
-- The voices. The spoken lines stay in Japanese, with the English in the text window.
 - Decorative calligraphy, such as the zodiac characters on the opening's character cards.
 - The game's name in the save list is kept as Twelve ～Sengoku Houshinden～.
 
